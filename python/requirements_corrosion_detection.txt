@@ -1,0 +1,29 @@
+# Requirements for Corrosion Detection System
+# Install with: pip install -r requirements_corrosion_detection.txt
+
+# Core dependencies
+numpy>=1.19.0
+
+# Image processing
+Pillow>=8.0.0
+
+# Optional: For advanced image processing and visualization
+# Uncomment if needed:
+# opencv-python>=4.5.0
+# matplotlib>=3.3.0
+# scipy>=1.5.0
+
+# Optional: For deep learning framework integration
+# Uncomment if you want to use modern frameworks:
+# tensorflow>=2.4.0
+# torch>=1.7.0
+# torchvision>=0.8.0
+
+# Optional: For data visualization
+# seaborn>=0.11.0
+# plotly>=4.14.0
+
+# Development and testing (optional)
+# pytest>=6.2.0
+# jupyter>=1.0.0
+# ipython>=7.20.0
